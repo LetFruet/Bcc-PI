@@ -1,0 +1,30 @@
+{
+  "folders": [
+    {
+      "name": "Unidade5",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "files.exclude": {
+      "**/.ipynb_checkpoints": true,
+      "**/__pycache__": true
+    },
+    "search.exclude": {
+      "**/.venv": true,
+      "**/.ipynb_checkpoints": true,
+      "**/__pycache__": true,
+      "**/*.keras": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-toolsai.jupyter"
+    ]
+  }
+}
